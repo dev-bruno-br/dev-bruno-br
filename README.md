@@ -7,7 +7,7 @@
 <p>
   <img src="./icons/delphi.svg" width="56" height="56" alt="Delphi" title="Delphi">
   <img src="https://skillicons.dev/icons?i=cs&theme=light" width="56" height="56" alt="C#" title="C#">
-  <img src="https://skillicons.dev/icons?i=lua&theme=light" width="56" height="56" alt="Java" title="Java">
+  <img src="https://skillicons.dev/icons?i=c&theme=light" width="56" height="56" alt="Java" title="Java">
   <img src="https://skillicons.dev/icons?i=python&theme=light" width="56" height="56" alt="Python" title="Python">
   <img src="./icons/firebird.svg" width="56" height="56" alt="FirebirdSQL" title="FirebirdSQL">
   <img src="https://skillicons.dev/icons?i=mysql&theme=light" width="56" height="56" alt="MySQL" title="MySQL">
